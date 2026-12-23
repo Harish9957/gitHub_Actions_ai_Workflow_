@@ -27,9 +27,6 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Convert repository name to lowercase
-        id: lowercase
-        run: echo "REPO=${GITHUB_REPOSITORY,,}" >> $GITHUB_OUTPUT
       - name: Format repository name for Docker
         id: lowercase
         run: |
