@@ -1,0 +1,19 @@
+# fly.toml app configuration file generated for workflows-9957 on 2026-12-23T16:55:56+05:30
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
+
+app = 'workflows-9957'
+primary_region = 'sin'
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = 'stop'
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ['app']
+
+[[vm]]
+  memory = '1gb'
+  cpus = 1
